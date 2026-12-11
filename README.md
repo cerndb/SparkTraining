@@ -47,6 +47,12 @@ Contact: Luca.Canali@cern.ch
 [NXCals-example_bis.ipynb](notebooks/NXCals-example_bis.ipynb)  
 [TPCDS_PySpark_CERN_SWAN_getstarted.ipynb](notebooks/TPCDS_PySpark_CERN_SWAN_getstarted.ipynb)  
   
+### Session 5: Spark 4 new features
+[Tutorial-Spark4_SQL.ipynb](notebooks/Tutorial-Spark4_SQL.ipynb) - Spark SQL, semi-structured data, notes on the migration from Spark 3   
+[Tutorial-Spark4_Python_Analytics.ipynb](notebooks/Tutorial-Spark4_Python_Analytics.ipynb) - Python UDFs, Python Data Source API, time series and analytics   
+[Tutorial-Spark4_Streaming_Connect.ipynb](notebooks/Tutorial-Spark4_Streaming_Connect.ipynb) - Structured Streaming and Spark Connect   
+Note: these notebooks require Spark 4.3 or higher
+
 ### Additional SWAN gallery notebooks
 [LHCb_OpenData_Spark.ipynb](notebooks/LHCb_OpenData_Spark.ipynb)   
 [Dimuon_Spark_ROOT_RDataFrame.ipynb](notebooks/Dimuon_Spark_ROOT_RDataFrame.ipynb)   
